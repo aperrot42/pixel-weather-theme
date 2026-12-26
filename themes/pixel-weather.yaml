@@ -8,6 +8,16 @@ Pixel Weather:
   mdc-shape-small: 0px
   mdc-shape-medium: 0px
   mdc-shape-large: 0px
+  ha-border-radius-sm: 0px
+  ha-border-radius-md: 0px
+  ha-border-radius-lg: 0px
+  ha-border-radius-xl: 0px
+  ha-border-radius-2xl: 0px
+  ha-border-radius-3xl: 0px
+  ha-border-radius-4xl: 0px
+  ha-border-radius-5xl: 0px
+  ha-border-radius-6xl: 0px
+  ha-border-radius-pill: 0px
 
   modes:
     dark:
@@ -22,9 +32,10 @@ Pixel Weather:
       primary-background-color: "#1b1814"
       secondary-background-color: "#26221c"
       lovelace-background: "#1b1814"
-      # Slightly see-through, so the weather shows behind cards placed in
-      # the Pixel Weather Card.
-      card-background-color: "rgba(38, 34, 28, 0.82)"
+      # Dialogs and menus use card-background-color and must stay solid.
+      # Only cards are slightly see-through, so the weather shows behind
+      # cards placed in the Pixel Weather Card.
+      card-background-color: "#26221c"
       ha-card-background: "rgba(38, 34, 28, 0.82)"
       ha-card-border-color: "#6e604b"
       divider-color: "#4a4135"
@@ -58,7 +69,7 @@ Pixel Weather:
       primary-background-color: "#ece4d2"
       secondary-background-color: "#e2d8c2"
       lovelace-background: "#ece4d2"
-      card-background-color: "rgba(245, 238, 223, 0.82)"
+      card-background-color: "#f5eedf"
       ha-card-background: "rgba(245, 238, 223, 0.82)"
       ha-card-border-color: "#8f7b57"
       divider-color: "#c2b08c"

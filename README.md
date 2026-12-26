@@ -4,7 +4,11 @@ A Home Assistant theme that gives every card the colours and square corners of t
 
 It sets a warm dark ground or a warm paper ground (it follows Home Assistant's light and dark mode), cream or dark text, flat square cards with a thin border, and slightly see-through card backgrounds so the weather shows behind cards placed inside the Pixel Weather Card.
 
-It is a plain theme: it changes colours and shapes, not how a thermostat or a slider is drawn. It needs nothing else installed, and it has not yet been tried on a real Home Assistant.
+| Dark | Light |
+| --- | --- |
+| ![Dark mode](docs/dark-cards.png) | ![Light mode](docs/light-cards.png) |
+
+It is a plain theme: it changes colours and shapes, not how a thermostat or a slider is drawn. It needs nothing else installed. Checked on Home Assistant 2026.2 in a desktop browser.
 
 ## Install
 
@@ -34,15 +38,17 @@ cards:
       - light.living_room
 ```
 
-With the theme on, the thermostat and the list are see-through and the weather moves behind them.
+With the theme on, the thermostat and the list are see-through and the weather moves behind them. Dialogs and menus stay solid.
+
+![Cards over the weather](docs/dark-weather.png)
 
 ## Optional: a pixel font
 
 A theme cannot ship a font. If you have a pixel font loaded in your dashboard already, add these two lines under `Pixel Weather:` in the theme file, with the font's name:
 
 ```yaml
-  primary-font-family: "'Your Pixel Font', monospace"
   ha-font-family-body: "'Your Pixel Font', monospace"
+  ha-font-family-heading: "'Your Pixel Font', monospace"
 ```
 
 ## Support
