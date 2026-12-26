@@ -1,0 +1,81 @@
+# Pixel Weather Theme: the colours and square corners of the Pixel Weather
+# Card for every other card. Follows Home Assistant's light and dark mode.
+Pixel Weather:
+  # Shapes: square, flat, no soft shadow.
+  ha-card-border-radius: 0px
+  ha-card-border-width: 2px
+  ha-card-box-shadow: none
+  mdc-shape-small: 0px
+  mdc-shape-medium: 0px
+  mdc-shape-large: 0px
+
+  modes:
+    dark:
+      primary-color: "#cdb48a"
+      accent-color: "#e8b04a"
+      text-primary-color: "#1b1814"
+
+      primary-text-color: "#f4ead6"
+      secondary-text-color: "#b9ab93"
+      disabled-text-color: "#8a7d69"
+
+      primary-background-color: "#1b1814"
+      secondary-background-color: "#26221c"
+      lovelace-background: "#1b1814"
+      # Slightly see-through, so the weather shows behind cards placed in
+      # the Pixel Weather Card.
+      card-background-color: "rgba(38, 34, 28, 0.82)"
+      ha-card-background: "rgba(38, 34, 28, 0.82)"
+      ha-card-border-color: "#6e604b"
+      divider-color: "#4a4135"
+
+      app-header-background-color: "#26221c"
+      app-header-text-color: "#f4ead6"
+      sidebar-background-color: "#1b1814"
+      sidebar-text-color: "#b9ab93"
+      sidebar-icon-color: "#b9ab93"
+      sidebar-selected-text-color: "#f4ead6"
+      sidebar-selected-icon-color: "#cdb48a"
+
+      state-icon-color: "#b9ab93"
+      state-icon-active-color: "#e8b04a"
+      switch-checked-color: "#cdb48a"
+
+      error-color: "#e07a5f"
+      warning-color: "#e8b04a"
+      success-color: "#8fb573"
+      info-color: "#7fb0d0"
+
+    light:
+      primary-color: "#7a5a26"
+      accent-color: "#a04a1c"
+      text-primary-color: "#f5eedf"
+
+      primary-text-color: "#2b2620"
+      secondary-text-color: "#6b6152"
+      disabled-text-color: "#8f8572"
+
+      primary-background-color: "#ece4d2"
+      secondary-background-color: "#e2d8c2"
+      lovelace-background: "#ece4d2"
+      card-background-color: "rgba(245, 238, 223, 0.82)"
+      ha-card-background: "rgba(245, 238, 223, 0.82)"
+      ha-card-border-color: "#8f7b57"
+      divider-color: "#c2b08c"
+
+      app-header-background-color: "#e2d8c2"
+      app-header-text-color: "#2b2620"
+      sidebar-background-color: "#ece4d2"
+      sidebar-text-color: "#6b6152"
+      sidebar-icon-color: "#6b6152"
+      sidebar-selected-text-color: "#2b2620"
+      sidebar-selected-icon-color: "#7a5a26"
+
+      state-icon-color: "#6b6152"
+      state-icon-active-color: "#a04a1c"
+      switch-checked-color: "#7a5a26"
+
+      error-color: "#b03a2e"
+      warning-color: "#8a6200"
+      success-color: "#4c7a34"
+      info-color: "#2f6a8f"

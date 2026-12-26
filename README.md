@@ -1,0 +1,52 @@
+# Pixel Weather Theme
+
+A Home Assistant theme that gives every card the colours and square corners of the [Pixel Weather Card](https://github.com/aperrot42/pixel-weather-card).
+
+It sets a warm dark ground or a warm paper ground (it follows Home Assistant's light and dark mode), cream or dark text, flat square cards with a thin border, and slightly see-through card backgrounds so the weather shows behind cards placed inside the Pixel Weather Card.
+
+It is a plain theme: it changes colours and shapes, not how a thermostat or a slider is drawn. It needs nothing else installed, and it has not yet been tried on a real Home Assistant.
+
+## Install
+
+1. Make sure `configuration.yaml` loads themes, then restart Home Assistant:
+
+   ```yaml
+   frontend:
+     themes: !include_dir_merge_named themes
+   ```
+
+2. In HACS, open the menu, choose **Custom repositories**, add `https://github.com/aperrot42/pixel-weather-theme` with type **Theme**, then download **Pixel Weather Theme**.
+
+   Without HACS: copy `themes/pixel-weather.yaml` into the `themes/` folder of your Home Assistant configuration.
+
+3. Developer tools, Actions, run **Frontend: Reload themes**.
+4. Choose **Pixel Weather** in your user profile, or for one dashboard in its settings.
+
+## With the card
+
+```yaml
+type: custom:pixel-weather-card
+cards:
+  - type: thermostat
+    entity: climate.living_room
+  - type: entities
+    entities:
+      - light.living_room
+```
+
+With the theme on, the thermostat and the list are see-through and the weather moves behind them.
+
+## Optional: a pixel font
+
+A theme cannot ship a font. If you have a pixel font loaded in your dashboard already, add these two lines under `Pixel Weather:` in the theme file, with the font's name:
+
+```yaml
+  primary-font-family: "'Your Pixel Font', monospace"
+  ha-font-family-body: "'Your Pixel Font', monospace"
+```
+
+## Support
+
+If you enjoy the theme, you can [buy me a coffee](https://www.buymeacoffee.com/antonin.uningenieur).
+
+MIT licence, see [LICENSE](LICENSE).
