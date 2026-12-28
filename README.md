@@ -50,7 +50,15 @@ The theme comes twice in the list: **Pixel Weather** keeps Home Assistant's font
 | --- | --- |
 | ![Pixel font, dark](docs/font-dark-cards.png) | ![Pixel font, light](docs/font-light-cards.png) |
 
-The font (Jersey 15) comes inside the [Pixel Weather Card](https://github.com/aperrot42/pixel-weather-card), version 0.3.0 or later, so there is nothing else to install. Without the card, or on pages that do not load it such as Settings opened directly, text falls back to the normal font.
+The font (Jersey 15) comes inside the [Pixel Weather Card](https://github.com/aperrot42/pixel-weather-card), so there is nothing else to install. Without the card, or on pages that do not load it such as Settings opened directly, text falls back to the normal font.
+
+## With the pixel controls
+
+The Pixel Weather Card also brings pixel-art controls (toggle, slider, thermostat, alarm keypad, graph and more). They take their colours from this theme, heating and cooling included.
+
+| Dark | Light |
+| --- | --- |
+| ![Pixel controls, dark](docs/controls-dark.png) | ![Pixel controls, light](docs/controls-light.png) |
 
 ## Support
 
