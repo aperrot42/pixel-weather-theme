@@ -18,6 +18,18 @@ Pixel Weather: &pixel_weather
   ha-border-radius-5xl: 0px
   ha-border-radius-6xl: 0px
   ha-border-radius-pill: 0px
+  ha-border-radius-circle: 0px
+  md-sys-shape-corner-extra-small: 0px
+  md-sys-shape-corner-small: 0px
+  md-sys-shape-corner-medium: 0px
+  md-sys-shape-corner-large: 0px
+  md-sys-shape-corner-extra-large: 0px
+  md-sys-shape-corner-full: 0px
+  control-button-border-radius: 0px
+  control-slider-border-radius: 0px
+  control-switch-border-radius: 0px
+  feature-border-radius: 0px
+  tile-icon-border-radius: 0px
 
   modes:
     dark:
