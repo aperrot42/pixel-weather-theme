@@ -1,6 +1,6 @@
 # Pixel Weather Theme: the colours and square corners of the Pixel Weather
 # Card for every other card. Follows Home Assistant's light and dark mode.
-Pixel Weather:
+Pixel Weather: &pixel_weather
   # Shapes: square, flat, no soft shadow.
   ha-card-border-radius: 0px
   ha-card-border-width: 2px
@@ -90,3 +90,11 @@ Pixel Weather:
       warning-color: "#8a6200"
       success-color: "#4c7a34"
       info-color: "#2f6a8f"
+
+# The same theme with the pixel font that comes with the Pixel Weather Card.
+# Without the card, text falls back to a normal font.
+Pixel Weather Pixel Font:
+  <<: *pixel_weather
+  ha-font-family-body: "'Jersey 15', Roboto, Noto, sans-serif"
+  ha-font-family-heading: "'Jersey 15', Roboto, Noto, sans-serif"
+  mdc-typography-font-family: "'Jersey 15', Roboto, Noto, sans-serif"
