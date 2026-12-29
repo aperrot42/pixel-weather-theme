@@ -64,7 +64,8 @@ Pixel Weather: &pixel_weather
       state-icon-active-color: "#e8b04a"
       switch-checked-color: "#cdb48a"
 
-      state-climate-heat-color: "#e07a5f"
+      # Heating has its own orange, so error-color keeps meaning errors.
+      state-climate-heat-color: "#e8923f"
       state-climate-cool-color: "#7fb0d0"
       error-color: "#e07a5f"
       warning-color: "#e8b04a"
@@ -100,7 +101,7 @@ Pixel Weather: &pixel_weather
       state-icon-active-color: "#a04a1c"
       switch-checked-color: "#7a5a26"
 
-      state-climate-heat-color: "#b03a2e"
+      state-climate-heat-color: "#a8551a"
       state-climate-cool-color: "#2f6a8f"
       error-color: "#b03a2e"
       warning-color: "#8a6200"

@@ -26,6 +26,18 @@ It is a plain theme: it changes colours and shapes, not how a thermostat or a sl
 3. Developer tools, Actions, run **Frontend: Reload themes**.
 4. Choose **Pixel Weather** or **Pixel Weather Pixel Font** in your user profile, or for one dashboard in its settings.
 
+## As the default for everybody
+
+To make it the theme of every user and device that has not chosen one, run the action **Frontend: Set theme** once (Developer tools, Actions), or from YAML:
+
+```yaml
+action: frontend.set_theme
+data:
+  name: Pixel Weather Pixel Font
+```
+
+Give only `name`: the theme carries its own dark mode, so no separate dark theme is needed.
+
 ## With the card
 
 ```yaml
